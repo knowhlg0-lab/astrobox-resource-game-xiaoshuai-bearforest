@@ -1,0 +1,75 @@
+{
+  "item": {
+    "id": "game.xiaoshuai.bearforest",
+    "restype": "quick_app",
+    "name": "熊大快跑小帅",
+    "description": "免费游戏《熊大快跑小帅》是我自己做的小米手环游戏移植了熊大快跑官方手机版的大部分内容增加角色熊二，还增加了道具等一些东西，地图角色也更还原",
+    "preview": [
+      "media/1797954364295.webp",
+      "media/1797954591789.webp",
+      "media/1797913249121.png"
+    ],
+    "icon": "media/1797955037875.webp",
+    "cover": "media/1797954799130.webp",
+    "author": [
+      {
+        "name": "bandbbs_3209772",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=aLP9ZLzUoWRnNZ4MIe%2FZFAABEiLu7MkPvyGeWTC9eZKvBvpl4IBAebK%2BXnmoiwDQ&busi_data=eyJncm91cENvZGUiOiIxMTM3NzI0MTIwIiwidG9rZW4iOiJQRzZ4eWg4Q2VGSWk5Qk9uSDgxQzJBYk5PT2dMTFJycSs5aWxBdUNwMUJkTHVUL2hsYjdUS2wwRTc3dDhsLzFoIiwidWluIjoiMzY2OTk0NjczNSJ9&data=3OdgEtFYh7-ahFiIVabJ9JthNEtAMJ1048EyunMJP5rR2Ciy88D02fMvZ5ygGMgUOoISdnKgjw5HLnYTlYOb1g&svctype=4&tempid=h5_group_info",
+      "icon": "users-three"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "0.6.2",
+      "file_name": "downloads/熊大快跑小帅流畅版小米11和10.rpk",
+      "versionCode": 28,
+      "updatelogs": [
+        {
+          "version": "0.6.2",
+          "content": "0.6.2 首发版：适配小米手环 10 / 11，支持熊大、熊二双角色与四大主题赛道，优化运行流畅度。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "0.6.2",
+      "file_name": "downloads/熊大快跑小帅流畅版小米11和10.rpk",
+      "versionCode": 28,
+      "updatelogs": [
+        {
+          "version": "0.6.2",
+          "content": "0.6.2 首发版：适配小米手环 10 / 11，支持熊大、熊二双角色与四大主题赛道，优化运行流畅度。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "0.6.2",
+      "file_name": "downloads/熊大快跑小帅流畅版小米11和10.rpk",
+      "versionCode": 28,
+      "updatelogs": [
+        {
+          "version": "0.6.2",
+          "content": "0.6.2 首发版：适配小米手环 10 / 11，支持熊大、熊二双角色与四大主题赛道，优化运行流畅度。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "0.6.2",
+      "file_name": "downloads/熊大快跑小帅流畅版小米11和10.rpk",
+      "versionCode": 28,
+      "updatelogs": [
+        {
+          "version": "0.6.2",
+          "content": "0.6.2 首发版：适配小米手环 10 / 11，支持熊大、熊二双角色与四大主题赛道，优化运行流畅度。"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
